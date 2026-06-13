@@ -40,7 +40,7 @@ const Resume = () => {
             <div className="absolute w-3 h-3 bg-brand-red rounded-full -left-[7px] top-2 glow-box"></div>
             <h4 className="text-xl font-bold text-white">B.Tech in Computer Science and Engineering</h4>
             <p className="text-brand-red font-medium mb-2">Oriental Institute of Science and Technology, Bhopal</p>
-            <p className="text-gray-400">CGPA: <span className="text-white font-bold">9.05</span></p>
+            <p className="text-gray-400">CGPA: <span className="text-white font-bold">9.11</span></p>
           </div>
         </motion.section>
 

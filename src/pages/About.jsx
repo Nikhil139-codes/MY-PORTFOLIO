@@ -4,7 +4,7 @@ const About = () => {
   const stats = [
     { label: 'DSA Problems Solved', value: '250+' },
     { label: 'Major Projects', value: '4+' },
-    { label: 'Branch Topper', value: '3×' },
+    { label: 'Branch Topper', value: '4×' },
     { label: 'Institute Topper', value: '1×' },
   ];
 
@@ -34,7 +34,7 @@ const About = () => {
             <li><strong className="text-white">Location:</strong> Bhopal, Madhya Pradesh</li>
             <li><strong className="text-white">College:</strong> Oriental Institute of Science and Technology, Bhopal</li>
             <li><strong className="text-white">Branch:</strong> Computer Science Engineering</li>
-            <li><strong className="text-white">CGPA:</strong> 9.05</li>
+            <li><strong className="text-white">CGPA:</strong> 9.11</li>
           </ul>
 
           <h3 className="text-2xl font-semibold mb-4 text-brand-red">My Journey</h3>

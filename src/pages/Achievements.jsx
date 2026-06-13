@@ -10,7 +10,7 @@ const achievements = [
     glow: 'group-hover:shadow-[0_0_30px_rgba(250,204,21,0.4)]'
   },
   {
-    title: '3× Branch Topper',
+    title: '4× Branch Topper',
     description: 'Consistently ranked first in Computer Science Engineering branch.',
     icon: <FaMedal className="text-4xl text-blue-400" />,
     color: 'border-blue-400/30 hover:border-blue-400/80',
